@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/arch-aarch64%20%7C%20amd64%20%7C%20armv7-blue" alt="Supported Architectures" />
-  <img src="https://img.shields.io/badge/version-0.9.1.4-blue" alt="Add-on Version" />
+  <img src="https://img.shields.io/badge/version-0.9.2-blue" alt="Add-on Version" />
   <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License" />
 </p>
 
